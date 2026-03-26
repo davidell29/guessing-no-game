@@ -2,6 +2,8 @@ import random
 
 secret_no = random.randint(1, 100)
 
+
+
 print(' ')
 print(' ')
 print("Welcome to the Number Guessing Game!\nI'm thinking of a number between 1 and 100.\nYou have 5 chances to guess the correct number.")
@@ -29,3 +31,14 @@ while True:
         print(f'WRONG! My number is less than {user_int}.')
     elif user_int < secret_no:
         print(f'WRONG! My number is greater than {user_int}.')
+
+
+def user_score():
+    total_score = 0
+
+    if user_int == secret_no:
+        total_score += 1
+        return total_score
+
+
+print(user_score())
